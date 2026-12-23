@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo Videos — jinyf2004</title>
+  <style>
+    :root { --bg:#f5f7fa; --card:#fff; --ink:#1a202c; --muted:#64748b; --accent:#2b6cb0; --line:#e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--bg); color: var(--ink); }
+    header { background: linear-gradient(135deg, #1a365d, #2b6cb0); color: #fff; padding: 36px 16px; text-align: center; }
+    header h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    header p { margin: 0; opacity: .9; }
+    main { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin-bottom: 18px; }
+    h2 { margin: 0 0 4px; font-size: 1.15rem; }
+    .meta { color: var(--muted); font-size: .9rem; margin: 0 0 12px; }
+    .meta a { color: var(--accent); text-decoration: none; }
+    video { width: 100%; border-radius: 8px; background: #000; display: block; }
+    footer { text-align: center; color: var(--muted); font-size: .82rem; padding-bottom: 28px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Project Demo Videos</h1>
+    <p>Short walkthroughs of my personal projects</p>
+  </header>
+  <main>
+    <div class="card">
+      <h2>1. Books Scraper — Python data pipeline</h2>
+      <p class="meta">Scrape 1,000 books across 50 categories → clean &amp; validate → 4 charts ·
+        <a href="https://github.com/jinyf2004/books-scraper">GitHub</a></p>
+      <video controls preload="metadata" src="videos/01-books-scraper.mp4"></video>
+    </div>
+    <div class="card">
+      <h2>2. Doc Q&amp;A — RAG document assistant</h2>
+      <p class="meta">Retrieval-augmented generation with citations, grounded prompts and LLM fallback ·
+        <a href="https://github.com/jinyf2004/rag-doc-qa">GitHub</a></p>
+      <video controls preload="metadata" src="videos/02-rag-doc-qa.mp4"></video>
+    </div>
+    <div class="card">
+      <h2>3. CSV Data Cleaner — browser tool</h2>
+      <p class="meta">Zero-dependency client-side CSV cleaning tool ·
+        <a href="https://jinyf2004.github.io/csv-cleaner/?sample=1">Live demo</a> ·
+        <a href="https://github.com/jinyf2004/csv-cleaner">GitHub</a></p>
+      <video controls preload="metadata" src="videos/03-csv-cleaner.mp4"></video>
+    </div>
+  </main>
+  <footer>github.com/jinyf2004</footer>
+</body>
+</html>
